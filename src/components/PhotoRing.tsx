@@ -42,7 +42,7 @@ const PhotoFrame = ({ src, angle, radius, size }: { src: string; angle: number; 
           <img 
             src={src} 
             alt="" 
-            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center 22%' }}
             onError={(e) => {
               (e.target as HTMLImageElement).src = 'https://via.placeholder.com/300/ff0066/ffffff?text=Photo';
             }}

@@ -201,7 +201,7 @@ const NameBillboard = () => {
   return (
     <group ref={ref} position={[0, 4.5, 0]}>
       <Text 
-        fontSize={0.7} 
+        fontSize={0.65} 
         color="#ffffff" 
         anchorX="center"
         anchorY="middle"
@@ -210,7 +210,7 @@ const NameBillboard = () => {
         fontWeight="bold"
         letterSpacing={0.08}
       >
-        Laura
+        Shiddiq
       </Text>
     </group>
   );
